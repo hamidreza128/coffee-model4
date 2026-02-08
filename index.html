@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roast & Mood | منوی کافه</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@200;300;400;500;700;800&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Vazirmatn', 'sans-serif'],
+                    },
+                    colors: {
+                        latte: { base: '#FFF8E1', 100: '#FFECB3' },
+                        espresso: { 800: '#4E342E', 900: '#3E2723' },
+                        bronze: { 400: '#D7CCC8', 500: '#A1887F', 600: '#8D6E63' }
+                    },
+                    boxShadow: {
+                        'warm': '0 10px 30px -5px rgba(62, 39, 35, 0.08)',
+                        'warm-hover': '0 20px 40px -5px rgba(62, 39, 35, 0.12)',
+                    },
+                    animation: { 'fade-in': 'fadeIn 0.6s ease-out forwards' },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0', transform: 'translateY(15px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        body { background-color: #FFF8E1; }
+    </style>
+</head>
+<body class="bg-latte-base text-espresso-900 min-h-screen antialiased pb-20">
+
+    <header class="sticky top-0 z-50 bg-latte-base/80 backdrop-blur-md border-b border-espresso-900/5 transition-all duration-300">
+        <div class="max-w-md mx-auto px-6 py-4 flex justify-between items-center">
+            
+            <div class="flex items-center gap-3">
+                <svg class="w-8 h-8 text-espresso-900" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12,22c4.97,0,9-4.03,9-9c0-4.97-9-13-9-13S3,8.03,3,13C3,17.97,7.03,22,12,22z M10.8,13.2 c-0.81,2.07-2.73,3.63-5.04,3.96C6.63,13.34,8.55,9.6,12.5,7c-0.34,2.94-1.39,5.54-2.92,7.7L10.8,13.2z M13.2,12.8 c0.81-2.07,2.73-3.63,5.04-3.96c-0.87,3.82-2.79,7.56-6.74,10.16C11.84,16.06,12.89,13.46,13.2,12.8L13.2,12.8z"/>
+                </svg>
+                <h1 class="text-xl font-bold tracking-tight text-espresso-900">Roast & Mood</h1>
+            </div>
+
+            <a href="https://instagram.com/YOUR_ID" class="text-espresso-900/70 hover:text-bronze-600 transition-colors p-1">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                </svg>
+            </a>
+        </div>
+    </header>
+
+    <section class="max-w-md mx-auto px-6 mt-6 mb-8">
+        <div class="relative rounded-3xl overflow-hidden shadow-warm h-48 bg-espresso-900">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80" 
+                 alt="Coffee Mood" 
+                 class="absolute inset-0 w-full h-full object-cover opacity-60 mix-blend-overlay">
+            
+            <div class="absolute inset-0 flex flex-col justify-center px-6">
+                <span class="text-bronze-400 text-xs font-bold tracking-widest uppercase mb-2">حال خوب</span>
+                <h2 class="text-3xl font-black text-latte-base leading-tight max-w-[70%]">
+                    قهوه‌ای برای شروع قصه تو
+                </h2>
+            </div>
+        </div>
+    </section>
+
+    <nav class="sticky top-[72px] z-40 bg-gradient-to-b from-latte-base/95 to-transparent pb-4 pt-2">
+        <div class="max-w-md mx-auto">
+            <div class="flex overflow-x-auto gap-3 px-6 pb-2 no-scrollbar" id="category-list">
+                </div>
+        </div>
+    </nav>
+
+    <main class="max-w-md mx-auto px-6">
+        <div id="menu-grid" class="grid grid-cols-1 gap-5">
+            </div>
+    </main>
+    
+    <footer class="mt-12 text-center py-10 bg-latte-100/50 border-t border-espresso-900/5">
+        <h3 class="text-espresso-900 font-bold text-lg mb-2">Roast & Mood</h3>
+        <p class="text-xs text-espresso-800/60 mb-6">تهران، خیابان فرشته، پلاک ۱۲</p>
+        
+        <a href="tel:02122003300" class="block text-2xl font-bold text-bronze-600 mb-6 hover:text-espresso-900 transition-colors" dir="ltr">
+            021-22003300
+        </a>
+
+        <div class="flex justify-center gap-6">
+            <a href="https://instagram.com/YOUR_ID" class="text-espresso-900/40 hover:text-bronze-600 transition-colors">
+                <i class="fab fa-instagram text-2xl"></i>
+            </a>
+            <a href="#" class="text-espresso-900/40 hover:text-bronze-600 transition-colors">
+                <i class="fab fa-whatsapp text-2xl"></i>
+            </a>
+            <a href="#" class="text-espresso-900/40 hover:text-bronze-600 transition-colors">
+                <i class="fab fa-telegram text-2xl"></i>
+            </a>
+        </div>
+        
+        <p class="text-[10px] text-espresso-900/30 mt-8">© 2024 Design by You</p>
+    </footer>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        const categories = [
+            { id: 'hot', name: 'بار گرم' },
+            { id: 'cold', name: 'بار سرد' },
+            { id: 'dessert', name: 'دسرها' },
+            { id: 'brew', name: 'دمی' }
+        ];
+
+        const menuItems = [
+            {
+                id: 1, cat: 'hot', title: 'کرم کارامل لته', price: '۹۵,۰۰۰',
+                desc: 'شیر فوم داده شده، اسپرسو، سیروپ کارامل دست‌ساز',
+                img: 'https://images.unsplash.com/photo-1595928642581-f50f4f3453a5?auto=format&fit=crop&w=300&q=80'
+            },
+            {
+                id: 2, cat: 'hot', title: 'کاپوچینو ویچنزا', price: '۸۸,۰۰۰',
+                desc: 'تعادل کامل شیر و قهوه با پودر کاکائو بلژیکی',
+                img: 'https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=300&q=80'
+            },
+            {
+                id: 3, cat: 'dessert', title: 'کروسان شکلاتی', price: '۸۵,۰۰۰',
+                desc: 'کره‌ای و ترد، مغز شکلات نوتلا',
+                img: 'https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=300&q=80'
+            },
+            {
+                id: 4, cat: 'cold', title: 'آیس امریکانو', price: '۷۰,۰۰۰',
+                desc: 'اسپرسو دبل شات، آب تصفیه شده، یخ',
+                img: 'https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=300&q=80'
+            },
+            {
+                id: 5, cat: 'cold', title: 'افوگاتو کلاسیک', price: '۹۰,۰۰۰',
+                desc: 'یک اسکوپ بستنی وانیلی غرق در اسپرسو داغ',
+                img: 'https://images.unsplash.com/photo-1594261699920-798b3f46f43e?auto=format&fit=crop&w=300&q=80'
+            },
+            {
+                id: 6, cat: 'dessert', title: 'چیزکیک لوتوس', price: '۱۱۰,۰۰۰',
+                desc: 'پایه بیسکوییت لوتوس، پنیر خامه‌ای غنی',
+                img: 'https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=300&q=80'
+            },
+             {
+                id: 7, cat: 'brew', title: 'وی شصت (V60)', price: '۱۰۰,۰۰۰',
+                desc: 'قهوه تک خاستگاه اتیوپی با نت‌های گلی',
+                img: 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=300&q=80'
+            }
+        ];
+
+        const navContainer = document.getElementById('category-list');
+        const gridContainer = document.getElementById('menu-grid');
+
+        function renderCategories(activeId = 'hot') {
+            navContainer.innerHTML = categories.map(cat => {
+                const isActive = cat.id === activeId;
+                const activeClass = 'bg-espresso-900 text-latte-base shadow-lg shadow-espresso-900/20 border-transparent';
+                const inactiveClass = 'bg-transparent text-espresso-900/60 border border-espresso-900/20 hover:border-espresso-900 hover:text-espresso-900';
+                return `<button onclick="filterItems('${cat.id}')" class="whitespace-nowrap px-6 py-2.5 rounded-full text-sm font-medium transition-all duration-300 ${isActive ? activeClass : inactiveClass}">${cat.name}</button>`;
+            }).join('');
+        }
+
+        function renderMenu(filter = 'hot') {
+            const items = filter === 'all' ? menuItems : menuItems.filter(i => i.cat === filter);
+            gridContainer.innerHTML = items.map((item, index) => `
+                <div class="group flex items-start gap-4 p-3 bg-white rounded-2xl shadow-warm hover:shadow-warm-hover hover:bg-orange-50 transition-all duration-300 cursor-pointer animate-fade-in" style="animation-delay: ${index * 100}ms">
+                    <div class="relative w-24 h-24 flex-shrink-0">
+                        <img src="${item.img}" alt="${item.title}" class="w-full h-full object-cover rounded-xl shadow-inner filter contrast-[0.9] sepia-[0.1] group-hover:contrast-100 group-hover:sepia-0 transition-all duration-500">
+                    </div>
+                    <div class="flex-grow flex flex-col h-24 justify-between py-1">
+                        <div>
+                            <h3 class="font-bold text-espresso-900 text-lg leading-tight mb-1">${item.title}</h3>
+                            <div class="border-b border-dashed border-bronze-500/30 w-full my-1.5"></div>
+                            <p class="text-xs text-espresso-800/70 font-light leading-relaxed line-clamp-2">${item.desc}</p>
+                        </div>
+                        
+                        <div class="flex items-end justify-end mt-auto">
+                            <div class="flex flex-col items-end">
+                                <span class="text-lg font-bold text-espresso-900">${item.price}</span>
+                                <span class="text-[10px] text-bronze-600 -mt-1 font-light">تومان</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function filterItems(id) {
+            renderCategories(id);
+            renderMenu(id);
+        }
+
+        renderCategories('hot');
+        renderMenu('hot');
+    </script>
+</body>
+</html>
